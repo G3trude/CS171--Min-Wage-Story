@@ -1,0 +1,441 @@
+year,dimension,group,hourly,atOrBelow
+2003,race,White,59109,1746
+2003,race,Black,9419,250
+2003,race,Asian,2528,51
+2003,race,Hispanic,11462,308
+2003,education,Less than HS,12405,620
+2003,education,HS graduate,26944,617
+2003,education,Some college,23640,700
+2003,education,Bachelor's+,9957,163
+2003,industry,Agriculture,639,27
+2003,industry,Construction and mining,5442,27
+2003,industry,Manufacturing,10621,58
+2003,industry,Wholesale and retail trade,12173,189
+2003,industry,Transportation and utilities,2881,20
+2003,industry,Information,1587,27
+2003,industry,Financial activities,3433,27
+2003,industry,Professional and business services,5274,65
+2003,industry,Education and health services,10926,177
+2003,industry,Leisure and hospitality,8093,1240
+2003,industry,Other services,2877,129
+2003,industry,Public sector,9001,114
+2004,race,White,59877,1681
+2004,race,Black,9417,227
+2004,race,Asian,2672,38
+2004,race,Hispanic,12073,250
+2004,education,Less than HS,12276,579
+2004,education,HS graduate,27399,633
+2004,education,Some college,24002,653
+2004,education,Bachelor's+,10262,139
+2004,industry,Agriculture,623,19
+2004,industry,Construction and mining,5864,19
+2004,industry,Manufacturing,10388,61
+2004,industry,Wholesale and retail trade,12456,181
+2004,industry,Transportation and utilities,2915,20
+2004,industry,Information,1472,14
+2004,industry,Financial activities,3453,33
+2004,industry,Professional and business services,5461,61
+2004,industry,Education and health services,11022,138
+2004,industry,Leisure and hospitality,8095,1242
+2004,industry,Other services,2959,102
+2004,industry,Public sector,9231,113
+2005,race,White,60978,1537
+2005,race,Black,9793,215
+2005,race,Asian,2720,65
+2005,race,Hispanic,12527,281
+2005,education,Less than HS,12647,561
+2005,education,HS graduate,27622,547
+2005,education,Some college,24654,645
+2005,education,Bachelor's+,10687,127
+2005,industry,Agriculture,641,15
+2005,industry,Construction and mining,6287,19
+2005,industry,Manufacturing,10299,39
+2005,industry,Wholesale and retail trade,12765,181
+2005,industry,Transportation and utilities,3029,22
+2005,industry,Information,1406,16
+2005,industry,Financial activities,3366,17
+2005,industry,Professional and business services,5537,59
+2005,industry,Education and health services,11335,126
+2005,industry,Leisure and hospitality,8420,1201
+2005,industry,Other services,3051,87
+2005,industry,Public sector,9474,100
+2006,race,White,61907,1434
+2006,race,Black,9903,173
+2006,race,Asian,2654,38
+2006,race,Hispanic,13121,223
+2006,education,Less than HS,12760,477
+2006,education,HS graduate,27767,535
+2006,education,Some college,25031,553
+2006,education,Bachelor's+,10956,127
+2006,industry,Agriculture,655,19
+2006,industry,Construction and mining,6558,13
+2006,industry,Manufacturing,10224,39
+2006,industry,Wholesale and retail trade,12921,140
+2006,industry,Transportation and utilities,3112,14
+2006,industry,Information,1476,15
+2006,industry,Financial activities,3449,18
+2006,industry,Professional and business services,5648,52
+2006,industry,Education and health services,11559,122
+2006,industry,Leisure and hospitality,8407,1067
+2006,industry,Other services,3097,91
+2006,industry,Public sector,9407,104
+2007,race,White,61061,1420
+2007,race,Black,9965,205
+2007,race,Asian,2730,51
+2007,race,Hispanic,13168,246
+2007,education,Less than HS,12202,419
+2007,education,HS graduate,27701,566
+2007,education,Some college,24707,602
+2007,education,Bachelor's+,11262,142
+2007,industry,Agriculture,688,9
+2007,industry,Construction and mining,6477,34
+2007,industry,Manufacturing,9862,38
+2007,industry,Wholesale and retail trade,12658,151
+2007,industry,Transportation and utilities,3160,18
+2007,industry,Information,1505,19
+2007,industry,Financial activities,3409,24
+2007,industry,Professional and business services,5767,43
+2007,industry,Education and health services,11455,144
+2007,industry,Leisure and hospitality,8520,1059
+2007,industry,Other services,2932,80
+2007,industry,Public sector,9441,111
+2008,race,White,60464,1783
+2008,race,Black,9866,308
+2008,race,Asian,2844,69
+2008,race,Hispanic,13070,324
+2008,education,Less than HS,11253,578
+2008,education,HS graduate,27163,709
+2008,education,Some college,25267,753
+2008,education,Bachelor's+,11622,187
+2008,industry,Agriculture,692,12
+2008,industry,Construction and mining,5863,30
+2008,industry,Manufacturing,9557,62
+2008,industry,Wholesale and retail trade,12437,271
+2008,industry,Transportation and utilities,3193,37
+2008,industry,Information,1475,21
+2008,industry,Financial activities,3338,33
+2008,industry,Professional and business services,5688,56
+2008,industry,Education and health services,11895,203
+2008,industry,Leisure and hospitality,8642,1247
+2008,industry,Other services,2978,119
+2008,industry,Public sector,9547,133
+2009,race,White,58633,2857
+2009,race,Black,9269,495
+2009,race,Asian,2718,117
+2009,race,Hispanic,12740,622
+2009,education,Less than HS,10211,1037
+2009,education,HS graduate,25693,1105
+2009,education,Some college,24960,1135
+2009,education,Bachelor's+,11746,295
+2009,industry,Agriculture,642,37
+2009,industry,Construction and mining,4953,46
+2009,industry,Manufacturing,8347,107
+2009,industry,Wholesale and retail trade,12085,567
+2009,industry,Transportation and utilities,2942,41
+2009,industry,Information,1288,35
+2009,industry,Financial activities,3251,44
+2009,industry,Professional and business services,5286,132
+2009,industry,Education and health services,12165,286
+2009,industry,Leisure and hospitality,8881,1844
+2009,industry,Other services,3045,209
+2009,industry,Public sector,9725,223
+2010,race,White,58529,3429
+2010,race,Black,9436,650
+2010,race,Asian,2920,140
+2010,race,Hispanic,12977,822
+2010,education,Less than HS,9768,1285
+2010,education,HS graduate,25768,1334
+2010,education,Some college,25030,1414
+2010,education,Bachelor's+,12336,327
+2010,industry,Agriculture,726,31
+2010,industry,Construction and mining,4674,46
+2010,industry,Manufacturing,8355,159
+2010,industry,Wholesale and retail trade,12123,811
+2010,industry,Transportation and utilities,2973,52
+2010,industry,Information,1267,49
+2010,industry,Financial activities,3154,73
+2010,industry,Professional and business services,5617,175
+2010,industry,Education and health services,12658,425
+2010,industry,Leisure and hospitality,8751,2015
+2010,industry,Other services,2905,255
+2010,industry,Public sector,9701,272
+2011,race,White,59314,3006
+2011,race,Black,9523,577
+2011,race,Asian,3037,99
+2011,race,Hispanic,13264,720
+2011,education,Less than HS,9562,1061
+2011,education,HS graduate,25710,1179
+2011,education,Some college,25858,1309
+2011,education,Bachelor's+,12796,279
+2011,industry,Agriculture,775,41
+2011,industry,Construction and mining,4793,44
+2011,industry,Manufacturing,8556,91
+2011,industry,Wholesale and retail trade,12423,669
+2011,industry,Transportation and utilities,3069,46
+2011,industry,Information,1273,36
+2011,industry,Financial activities,3228,40
+2011,industry,Professional and business services,5857,157
+2011,industry,Education and health services,12636,355
+2011,industry,Leisure and hospitality,8943,1963
+2011,industry,Other services,2970,183
+2011,industry,Public sector,9401,204
+2012,race,White,59180,2760
+2012,race,Black,10049,533
+2012,race,Asian,3403,117
+2012,race,Hispanic,14404,718
+2012,education,Less than HS,9601,989
+2012,education,HS graduate,25732,1047
+2012,education,Some college,26544,1230
+2012,education,Bachelor's+,13400,284
+2012,industry,Agriculture,775,35
+2012,industry,Construction and mining,4815,33
+2012,industry,Manufacturing,8757,116
+2012,industry,Wholesale and retail trade,12430,583
+2012,industry,Transportation and utilities,3187,48
+2012,industry,Information,1190,35
+2012,industry,Financial activities,3309,36
+2012,industry,Professional and business services,6130,150
+2012,industry,Education and health services,12908,330
+2012,industry,Leisure and hospitality,9821,1819
+2012,industry,Other services,3145,193
+2012,industry,Public sector,9349,173
+2013,race,White,59515,2554
+2013,race,Black,10233,500
+2013,race,Asian,3495,114
+2013,race,Hispanic,14706,643
+2013,education,Less than HS,9436,927
+2013,education,HS graduate,25796,980
+2013,education,Some college,26857,1133
+2013,education,Bachelor's+,13859,260
+2013,industry,Agriculture,742,31
+2013,industry,Construction and mining,5066,42
+2013,industry,Manufacturing,8889,94
+2013,industry,Wholesale and retail trade,12446,487
+2013,industry,Transportation and utilities,3310,36
+2013,industry,Information,1140,32
+2013,industry,Financial activities,3362,29
+2013,industry,Professional and business services,6161,129
+2013,industry,Education and health services,12803,278
+2013,industry,Leisure and hospitality,9546,1814
+2013,industry,Other services,3157,172
+2013,industry,Public sector,9326,157
+2014,race,White,60245,2284
+2014,race,Black,10669,460
+2014,race,Asian,3498,109
+2014,race,Hispanic,15301,519
+2014,education,Less than HS,9403,690
+2014,education,HS graduate,26540,938
+2014,education,Some college,27028,1093
+2014,education,Bachelor's+,14236,273
+2014,industry,Agriculture,767,19
+2014,industry,Construction and mining,5397,22
+2014,industry,Manufacturing,9205,83
+2014,industry,Wholesale and retail trade,12697,417
+2014,industry,Transportation and utilities,3405,43
+2014,industry,Information,1175,28
+2014,industry,Financial activities,3281,28
+2014,industry,Professional and business services,6220,111
+2014,industry,Education and health services,13123,243
+2014,industry,Leisure and hospitality,9525,1710
+2014,industry,Other services,3162,136
+2014,industry,Public sector,9251,149
+2015,race,White,60306,1872
+2015,race,Black,11178,481
+2015,race,Asian,3690,109
+2015,race,Hispanic,15809,459
+2015,education,Less than HS,9670,556
+2015,education,HS graduate,26554,873
+2015,education,Some college,27285,860
+2015,education,Bachelor's+,14723,272
+2015,industry,Agriculture,825,29
+2015,industry,Construction and mining,5282,28
+2015,industry,Manufacturing,9094,89
+2015,industry,Wholesale and retail trade,13021,346
+2015,industry,Transportation and utilities,3395,43
+2015,industry,Information,1079,18
+2015,industry,Financial activities,3499,23
+2015,industry,Professional and business services,6336,91
+2015,industry,Education and health services,13283,213
+2015,industry,Leisure and hospitality,9828,1459
+2015,industry,Other services,3254,101
+2015,industry,Public sector,9337,121
+2016,race,White,61080,1597
+2016,race,Black,11681,390
+2016,race,Asian,3692,96
+2016,race,Hispanic,16241,366
+2016,education,Less than HS,9725,459
+2016,education,HS graduate,26919,667
+2016,education,Some college,27902,783
+2016,education,Bachelor's+,15337,245
+2016,industry,Agriculture,851,12
+2016,industry,Construction and mining,5449,21
+2016,industry,Manufacturing,9307,67
+2016,industry,Wholesale and retail trade,12776,219
+2016,industry,Transportation and utilities,3652,46
+2016,industry,Information,1057,17
+2016,industry,Financial activities,3668,26
+2016,industry,Professional and business services,6490,62
+2016,industry,Education and health services,13771,199
+2016,industry,Leisure and hospitality,10107,1276
+2016,industry,Other services,3268,88
+2016,industry,Public sector,9486,118
+2017,race,White,61258,1375
+2017,race,Black,11829,301
+2017,race,Asian,4001,70
+2017,race,Hispanic,16604,301
+2017,education,Less than HS,9608,415
+2017,education,HS graduate,26851,554
+2017,education,Some college,27877,672
+2017,education,Bachelor's+,16104,183
+2017,industry,Agriculture,886,6
+2017,industry,Construction and mining,5691,15
+2017,industry,Manufacturing,9274,52
+2017,industry,Wholesale and retail trade,12922,207
+2017,industry,Transportation and utilities,3684,25
+2017,industry,Information,1086,6
+2017,industry,Financial activities,3545,24
+2017,industry,Professional and business services,6607,63
+2017,industry,Education and health services,13813,159
+2017,industry,Leisure and hospitality,10015,1105
+2017,industry,Other services,3271,79
+2017,industry,Public sector,9645,80
+2018,race,White,62204,1242
+2018,race,Black,12135,313
+2018,race,Asian,4130,69
+2018,race,Hispanic,17452,324
+2018,education,Less than HS,9579,330
+2018,education,HS graduate,27305,538
+2018,education,Some college,28012,606
+2018,education,Bachelor's+,17019,237
+2018,industry,Agriculture,908,6
+2018,industry,Construction and mining,5926,13
+2018,industry,Manufacturing,9407,62
+2018,industry,Wholesale and retail trade,12988,149
+2018,industry,Transportation and utilities,3742,26
+2018,industry,Information,1118,12
+2018,industry,Financial activities,3599,18
+2018,industry,Professional and business services,6812,80
+2018,industry,Education and health services,14262,132
+2018,industry,Leisure and hospitality,9959,1049
+2018,industry,Other services,3514,75
+2018,industry,Public sector,9681,89
+2019,race,White,62461,1164
+2019,race,Black,12063,287
+2019,race,Asian,4159,70
+2019,race,Hispanic,17941,292
+2019,education,Less than HS,9365,291
+2019,education,HS graduate,27980,547
+2019,education,Some college,27701,560
+2019,education,Bachelor's+,17243,204
+2019,industry,Agriculture,934,10
+2019,industry,Construction and mining,5878,14
+2019,industry,Manufacturing,9455,38
+2019,industry,Wholesale and retail trade,12527,141
+2019,industry,Transportation and utilities,4059,34
+2019,industry,Information,1030,15
+2019,industry,Financial activities,3554,19
+2019,industry,Professional and business services,6763,56
+2019,industry,Education and health services,14600,149
+2019,industry,Leisure and hospitality,10307,977
+2019,industry,Other services,3492,62
+2019,industry,Public sector,9689,88
+2020,race,White,55889,810
+2020,race,Black,10738,196
+2020,race,Asian,3533,43
+2020,race,Hispanic,16220,205
+2020,education,Less than HS,7860,170
+2020,education,HS graduate,24685,390
+2020,education,Some college,24578,390
+2020,education,Bachelor's+,16183,162
+2020,industry,Agriculture,847,11
+2020,industry,Construction and mining,5409,18
+2020,industry,Manufacturing,8288,37
+2020,industry,Wholesale and retail trade,11846,97
+2020,industry,Transportation and utilities,3826,15
+2020,industry,Information,877,5
+2020,industry,Financial activities,3217,10
+2020,industry,Professional and business services,6103,27
+2020,industry,Education and health services,13146,129
+2020,industry,Leisure and hospitality,7933,667
+2020,industry,Other services,2753,42
+2020,industry,Public sector,9057,54
+2021,race,White,58021,832
+2021,race,Black,11019,146
+2021,race,Asian,3809,44
+2021,race,Hispanic,16998,226
+2021,education,Less than HS,8505,163
+2021,education,HS graduate,25888,376
+2021,education,Some college,24960,393
+2021,education,Bachelor's+,16772,161
+2021,industry,Agriculture,839,0
+2021,industry,Construction and mining,5563,10
+2021,industry,Manufacturing,8391,30
+2021,industry,Wholesale and retail trade,12514,65
+2021,industry,Transportation and utilities,4269,27
+2021,industry,Information,894,2
+2021,industry,Financial activities,3178,8
+2021,industry,Professional and business services,6137,25
+2021,industry,Education and health services,13445,77
+2021,industry,Leisure and hospitality,8907,715
+2021,industry,Other services,3032,65
+2021,industry,Public sector,8957,68
+2022,race,White,59397,743
+2022,race,Black,11745,179
+2022,race,Asian,4058,52
+2022,race,Hispanic,18003,181
+2022,education,Less than HS,8971,119
+2022,education,HS graduate,27372,368
+2022,education,Some college,25078,378
+2022,education,Bachelor's+,17309,158
+2022,industry,Agriculture,802,8
+2022,industry,Construction and mining,5861,9
+2022,industry,Manufacturing,8573,35
+2022,industry,Wholesale and retail trade,12325,79
+2022,industry,Transportation and utilities,4530,14
+2022,industry,Information,907,10
+2022,industry,Financial activities,3179,8
+2022,industry,Professional and business services,6495,41
+2022,industry,Education and health services,13949,92
+2022,industry,Leisure and hospitality,9558,639
+2022,industry,Other services,3163,39
+2022,industry,Public sector,9387,50
+2023,race,White,60299,666
+2023,race,Black,12353,130
+2023,race,Asian,4083,27
+2023,race,Hispanic,18841,168
+2023,education,Less than HS,8947,142
+2023,education,HS graduate,27978,252
+2023,education,Some college,25415,303
+2023,education,Bachelor's+,18199,172
+2023,industry,Agriculture,820,4
+2023,industry,Construction and mining,5998,14
+2023,industry,Manufacturing,8917,24
+2023,industry,Wholesale and retail trade,12329,45
+2023,industry,Transportation and utilities,4513,22
+2023,industry,Information,900,6
+2023,industry,Financial activities,3180,9
+2023,industry,Professional and business services,6645,25
+2023,industry,Education and health services,14451,60
+2023,industry,Leisure and hospitality,9892,603
+2023,industry,Other services,3291,27
+2023,industry,Public sector,9603,31
+2024,race,White,60147,659
+2024,race,Black,12178,112
+2024,race,Asian,4229,30
+2024,race,Hispanic,19085,157
+2024,education,Less than HS,8790,130
+2024,education,HS graduate,27828,287
+2024,education,Some college,25246,270
+2024,education,Bachelor's+,18484,155
+2024,industry,Agriculture,864,12
+2024,industry,Construction and mining,5938,0
+2024,industry,Manufacturing,8448,27
+2024,industry,Wholesale and retail trade,12320,48
+2024,industry,Transportation and utilities,4390,19
+2024,industry,Information,772,4
+2024,industry,Financial activities,3271,11
+2024,industry,Professional and business services,6851,41
+2024,industry,Education and health services,14842,58
+2024,industry,Leisure and hospitality,9758,551
+2024,industry,Other services,3150,26
+2024,industry,Public sector,9744,45

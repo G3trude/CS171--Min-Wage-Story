@@ -1,0 +1,22 @@
+benefit,group,access,participation,takeup
+retirement,All private-industry workers,72,53,73
+retirement,Full time,81,62,77
+retirement,Part time,47,23,49
+retirement,Lowest 10% wage category,38,15,40
+retirement,Lowest 25% wage category,49,23,47
+retirement,Highest 25% wage category,91,80,89
+retirement,Highest 10% wage category,93,83,89
+medical,All private-industry workers,72,45,63
+medical,Full time,87,57,65
+medical,Part time,25,10,42
+medical,Lowest 10% wage category,31,9,31
+medical,Lowest 25% wage category,41,18,45
+medical,Highest 25% wage category,93,66,71
+medical,Highest 10% wage category,96,68,71
+sickleave,All private-industry workers,80,,
+sickleave,Full time,88,,
+sickleave,Part time,56,,
+sickleave,Lowest 10% wage category,41,,
+sickleave,Lowest 25% wage category,58,,
+sickleave,Highest 25% wage category,94,,
+sickleave,Highest 10% wage category,96,,

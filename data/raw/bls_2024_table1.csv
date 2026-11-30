@@ -1,0 +1,9 @@
+dimension,group,hourly,atOrBelow,atMin,belowMin,pctAtOrBelow
+total,All hourly workers (16+),80348,843,82,760,1.0
+age,16 to 19,5092,134,22,112,2.6
+age,16 to 24,15969,363,44,320,2.3
+age,25 and over,64379,479,39,441,0.7
+sex,Women,40194,520,42,478,1.3
+sex,Men,40154,323,41,282,0.8
+work,Part-time (<35 hrs/wk),19828,471,53,418,2.4
+work,Full-time (35+ hrs/wk),60437,367,29,338,0.6
